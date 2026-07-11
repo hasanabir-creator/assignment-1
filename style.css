@@ -1,0 +1,123 @@
+/* Defualt reset */
+*{
+    padding: 0;
+    margin: 0;
+}
+/* structure fixed */
+.container{
+    max-width: 1200px;
+    margin: auto;
+}
+/* navigation style start */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0px;
+    
+}
+
+nav ul{
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    gap: 40px;
+    align-items: center;
+}
+ul a{
+    text-decoration: none;
+    color: black;
+}
+
+.navbar a:hover{
+    color: rgb(70, 86, 180);
+ 
+}
+/* navigation end  */
+
+/* common button style */
+.common-btn{
+    background-color: blue;
+    border-radius: 5px 5px;
+    padding: 8px 12px;
+    border: 5px;
+    font-size: 12px;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+/* hero section start  */
+.background-img{
+    background-image: url('./images/banner.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border:none;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+
+}
+.code-connect-create{
+    text-align: center;
+    margin-top: 50px;
+}
+.italic{
+font-style: italic;
+}
+.code-connect-create h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+    margin-top: 0px;
+    color: white;
+}
+.code-connect-create p{
+    color: white;
+    margin: 0 auto;
+    width: 500px;
+    
+}
+.hero-btn{
+    margin-top: 250px;
+    text-align: center;
+    cursor: pointer;
+}
+/* hero section end  */
+
+/* speaker section start  */
+.meet-the-spekers{
+    text-align: center;
+    padding: 10px 20px;
+    margin:  80px 0;}
+.speaker-parent{
+     display: grid;
+    grid-template-columns:repeat(2,1fr);
+    align-items: center;
+    text-align: center;
+    margin: 80px;
+    gap: 50px;
+}
+
+.speaker-parent img {
+    border-radius:8px 8px 0 0 ;
+    width: 100%;
+}
+
+.designation{
+    color: blue;
+    font-size: 12px; 
+}
+/* card person details  */
+.text{
+    margin-top: 3px;
+text-align: left;
+margin-left: 12px;
+display: flex;
+flex-direction: column;
+gap: 5px;
+padding: 5px;
+}
+.position{
+    color: gray;
+}
