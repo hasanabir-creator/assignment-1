@@ -284,6 +284,17 @@ color: rgb(182, 180, 180);}
 
 /* footer section start  */
 
+.footer-social-img img{
+    width: 25px;
+}
+.logo-mini{
+    display: flex;
+    
+}
 .footer-social-img{
-    width: 5px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 50px;
+    padding-bottom: 30px;
+    margin-right: 50px;
 }
