@@ -54,14 +54,14 @@ ul a{
     background-position: center;
     background-repeat: no-repeat;
     border:none;
-    height: 500px;
+    height: 620px;
     display: flex;
     flex-direction: column;
 
 }
 .code-connect-create{
     text-align: center;
-    margin-top: 70px;
+    margin-top: 80px;
    
 }
 .italic{
@@ -81,7 +81,7 @@ font-style: italic;
     font-size: 13px;
 }
 .hero-btn{
-    margin-top: 250px;
+    margin-top: 300px;
     text-align: center;
     cursor: pointer;
 }
@@ -133,8 +133,8 @@ padding: 5px;
 
 .card-head{
     text-align: center;
-    padding: 20px 0px;
-    margin-bottom: 50px;
+    padding: 50px 0px;
+    margin-top: 50px;
     list-style: none;
     
 }
@@ -233,4 +233,57 @@ color: rgb(75, 72, 72) ;
     padding: 10px 0px;
     margin: 30px 0px;
     width: 100%;
+}
+/* card section end  */
+
+
+/* devconf section start  */
+/* section head  */
+.why-join-devconf-head{
+    text-align: center;
+    padding: 80px 0;
+    margin-top: 200px;
+    color: rgb(252, 252, 252);
+}
+.why-join-devconf-head p{
+    font-size: 11px;
+    padding: 10px 0;
+color: rgb(182, 180, 180);}
+.bgimage{
+    background-image: url("./images/bgimage.png");
+    height: 623px;
+    
+}
+/* section head end  */
+.why-join-devconf-parent{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    margin: 20px 80px ;
+    color: rgb(201, 199, 199);
+    margin-top: 20px;
+}
+.cmn-h3{
+    padding-bottom: 10px;
+}
+.why-join-devconf-parent img{
+    width: 40px;
+    background-color: rgb(224, 220, 220);
+    padding: 3px 3px;
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 50px ;
+}
+.cmn-card{
+    width: 250px;
+    line-height: 25px;
+    background-color:#0a141f;
+    height: 270px;
+}
+
+/* devconf section end  */
+
+/* footer section start  */
+
+.footer-social-img{
+    width: 5px;
 }
